@@ -1,0 +1,22 @@
+:root{--navy:#142C3B;--teal:#24BFA6;--gray:#F1F4F6;--muted:#566873}
+*{box-sizing:border-box}body{margin:0;font:16px/1.5 system-ui,sans-serif;background:var(--gray);color:var(--navy)}
+h1{margin:0;font-size:1.6rem}h1 span{color:var(--teal)}h2,h3{margin:0 0 12px}
+.card{background:#fff;border-radius:12px;padding:20px;margin:12px 0;box-shadow:0 1px 3px #142c3b1a}
+.center{min-height:100vh;display:grid;place-items:center;padding:16px}.narrow{width:100%;max-width:380px}
+.brand{margin-bottom:16px}.brand p{margin:0;color:var(--muted)}
+form{display:flex;flex-direction:column;gap:12px}label{display:flex;flex-direction:column;gap:4px;font-weight:600}
+input,select{font:inherit;padding:10px;border:1px solid #b8c4cb;border-radius:8px;background:#fff;color:inherit}
+button{font:inherit;font-weight:600;padding:10px 16px;border:0;border-radius:8px;background:var(--teal);color:var(--navy);cursor:pointer}
+button:disabled{opacity:.6}button.link{background:none;padding:6px 8px;text-decoration:underline}
+:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+footer{display:flex;justify-content:space-between;margin-top:16px}
+.error{color:#a4161a;background:#fdecec;padding:10px;border-radius:8px;margin:0}.muted{color:var(--muted)}
+.qr{width:180px;height:180px;align-self:center}code{overflow-wrap:anywhere}
+.shell{display:flex;min-height:100vh}nav{width:220px;background:var(--navy);color:#fff;padding:20px 12px;display:flex;flex-direction:column;gap:4px}
+nav h1{padding:0 8px 16px}nav button{background:none;color:#fff;text-align:left}nav button[aria-current]{background:var(--teal);color:var(--navy)}
+.content{flex:1;min-width:0}.top{display:flex;align-items:center;gap:12px;background:#fff;padding:12px 24px;flex-wrap:wrap}.spacer{flex:1}
+.content main{padding:24px}.row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+table{width:100%;border-collapse:collapse}th,td{text-align:left;padding:10px;border-bottom:1px solid var(--gray);vertical-align:top}
+.scroll{overflow-x:auto}fieldset{border:1px solid #b8c4cb;border-radius:8px}.check{flex-direction:row;align-items:center;font-weight:400;gap:8px}
+.badge{padding:2px 8px;border-radius:99px;background:var(--gray);font-size:.85rem}.badge.active{background:#d5f5ee}.badge.blocked{background:#fdecec}
+@media(max-width:700px){.shell{flex-direction:column}nav{width:auto;flex-direction:row;overflow-x:auto;padding:10px}nav h1{display:none}nav button{white-space:nowrap}.content main{padding:14px}}

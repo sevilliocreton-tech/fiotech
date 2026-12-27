@@ -1,0 +1,3 @@
+{ "name": "fiotech", "private": true, "workspaces": ["apps/web"],
+  "scripts": { "test": "tsx --test packages/shared/test/*.test.ts", "typecheck": "tsc -p tsconfig.json", "build:web": "npm run build -w apps/web", "test:db": "supabase/tests/run.sh" },
+  "devDependencies": { "tsx": "^4" } }

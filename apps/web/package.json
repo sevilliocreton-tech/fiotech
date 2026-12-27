@@ -1,0 +1,4 @@
+{ "name": "@fiotech/web", "private": true, "type": "module",
+  "scripts": { "build": "node build.mjs" },
+  "dependencies": { "@supabase/supabase-js": "^2", "react": "^19", "react-dom": "^19" },
+  "devDependencies": { "esbuild": "^0.25", "typescript": "^5", "@types/react": "^19", "@types/react-dom": "^19" } }
